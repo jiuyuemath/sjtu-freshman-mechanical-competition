@@ -1,0 +1,12 @@
+# Automatically normalize text files; keep CAD files binary.
+* text=auto
+
+*.SLDPRT binary
+*.sldprt binary
+*.SLDASM binary
+*.sldasm binary
+*.SLDDRW binary
+*.slddrw binary
+*.zip binary
+
+*.md text eol=lf

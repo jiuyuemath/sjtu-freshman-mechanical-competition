@@ -1,0 +1,23 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SolidWorks and temporary files
+~$*
+*.tmp
+*.bak
+
+# Editor settings
+.vscode/
+.idea/
+
+# Arduino and embedded build outputs
+build/
+*.elf
+*.eep
+*.hex
+
+# Compiled executables
+*.exe
+*.out
