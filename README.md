@@ -12,6 +12,8 @@ The robot is built around an Arduino Uno with a Qiguopai expansion/driver board 
 
 The mechanical design includes laser-cut base plates, slide rails, and spacers, together with 3D-printed components such as feeding trays and support structures. The firmware provides omnidirectional chassis control, two-level launch-motor speed control, servo actions, a timed automatic sequence, and software safety functions including emergency stop and connection-loss protection.
 
+One notable design iteration addressed excessive friction in the feeding tray. We cut a plastic garbage-bag handle into a ring and fitted it inside the tray to create a smoother contact surface for the balls, paddles, and tray wall. This simple low-friction liner worked very well in testing and remained in the final design.
+
 In our practical tests, the friction-wheel launcher delivered medium-to-high accuracy and a high maximum range. It was easy to achieve the expected results when extreme precision was not required, although its precision ceiling was lower than that of a well-engineered catapult. These are qualitative observations rather than standardized benchmark results.
 
 ## 方案概览
@@ -65,6 +67,16 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 | 其他零件 | 13 | 底板、垫板、挡板、螺柱、插销等 |
 
 使用支持 `.SLDPRT` 的 SolidWorks 版本即可打开零件，实际版本兼容性以本机软件为准。当前仓库不包含装配体（`.SLDASM`）、工程图（`.SLDDRW`）、渲染图或直接用于加工的 DXF、STL 文件；重新制造前需从模型导出对应格式并核对尺寸。
+
+### 弹盘减摩环：沿用至终版的改进
+
+早期测试中，拨片带动球在弹盘内转动时，球、拨片与盘内壁之间存在较大的摩擦，影响转动和供弹的顺畅性。
+
+为解决这一问题，我们将一段**垃圾袋塑料提手**剪下，制成环形衬圈并安装在弹盘内侧。较光滑的塑料表面替代了部分原有接触面，减少了球、拨片与打印盘壁之间的直接摩擦。这个结构简单、成本很低的改进在实际测试中效果很好，因此一直沿用到了最终版弹盘。
+
+| 减摩环所用塑料提手材料 | 最终版弹盘顶部 | 最终版弹盘侧面 |
+| --- | --- | --- |
+| ![用于制作减摩环的垃圾袋塑料提手材料](docs/images/garbage-bag-handle-material.jpg) | ![最终版弹盘顶部实物](docs/images/feeding-tray-top.jpg) | ![最终版弹盘侧面实物](docs/images/feeding-tray-side.jpg) |
 
 ## 控制程序
 
@@ -159,6 +171,8 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 │   ├── 拨片/                            # 不同规格的拨片
 │   ├── 支撑柱/                          # 不同高度的支撑柱
 │   └── *.SLDPRT                         # 底板、挡板、螺柱等其他零件
+├── docs/
+│   └── images/                          # 弹盘实物与减摩环材料照片
 ├── firmware/
 │   └── robot_controller/
 │       └── robot_controller.ino         # Arduino Uno 控制程序
