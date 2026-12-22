@@ -201,4 +201,4 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 
 本仓库保留比赛原始模型和控制逻辑，仅进行了目录整理、代码文件更名及说明文档补充。
 
-当前尚未添加开源许可证。若计划公开仓库或允许他人复用，请由团队成员确认后添加合适的 `LICENSE` 文件。
+本项目采用 [MIT License](LICENSE)，版权所有 © 2026 Cui Ding。使用、修改和再分发本项目时，请保留原版权及许可声明。
