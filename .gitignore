@@ -21,3 +21,6 @@ build/
 # Compiled executables
 *.exe
 *.out
+
+# Private competition documents: never upload award lists
+/*获奖名单*.pdf

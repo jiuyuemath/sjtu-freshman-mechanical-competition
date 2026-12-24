@@ -1,8 +1,8 @@
-# 上海交通大学新生机械赛｜亚军项目
+# 上海交通大学新生机械创意大赛｜亚军项目
 
 **Freshman Mechanical Competition · School of Mechanical Engineering, Shanghai Jiao Tong University**
 
-> 🥈 本项目为上海交通大学机械与动力工程学院新生机械赛参赛作品，最终获得第二名（亚军）。项目由机械建模与控制代码两部分组成，机器人采用麦克纳姆轮底盘、摩擦轮式发射装置和舵机供弹机构。
+> 🥈 本项目为第十四届上海交通大学机械与动力工程学院新生机械创意大赛参赛作品，最终获得第二名（亚军）。项目由机械建模与控制代码两部分组成，机器人采用麦克纳姆轮底盘、摩擦轮式发射装置和舵机供弹机构。
 
 ## English Overview
 
@@ -15,6 +15,32 @@ The mechanical design includes laser-cut base plates, slide rails, and spacers, 
 One notable design iteration addressed excessive friction in the feeding tray. We cut a plastic garbage-bag handle into a ring and fitted it inside the tray to create a smoother contact surface for the balls, paddles, and tray wall. This simple low-friction liner worked very well in testing and remained in the final design.
 
 In our practical tests, the friction-wheel launcher delivered medium-to-high accuracy and a high maximum range. It was easy to achieve the expected results when extreme precision was not required, although its precision ceiling was lower than that of a well-engineered catapult. These are qualitative observations rather than standardized benchmark results.
+
+## 赛事背景
+
+本届赛题为 **“破壁攻城战”**。红、蓝两队分别驻守中央城墙两侧，通过越墙抛射、穿孔直射和防御拦截展开 **1V1 攻防**。每场比赛连续计时 **5 分钟**，最终得分更高的一方获胜。
+
+### 场地与得分方式
+
+| 项目 | 手册规定 |
+| --- | --- |
+| 比赛主区域 | 5500 mm × 2500 mm |
+| 中央城墙 | 两座并排的城墙，各高 600 mm，间隔 400 mm |
+| 地面穿孔 | 使用红、蓝小球；小球停留在中央区每个计 10 分，停留在对方城内每个计 15 分 |
+| 高空投石 | 使用黄色小球；打入对方外城、内城、瞭望塔分别计 30、50、70 分 |
+| 比赛小球 | 官方统一提供，直径均为 30 mm |
+
+### 车检关键约束
+
+| 项目 | 上限或要求 |
+| --- | --- |
+| 静态尺寸 | 不超过 400 mm × 400 mm × 300 mm |
+| 动态尺寸 | 不超过 500 mm × 500 mm × 400 mm |
+| 整车重量 | 不超过 3 kg，包含电池及所有比赛机构 |
+| 电路电压 | 任意两点间额定电压不得超过 12 V |
+| 控制方式 | 仅限无线遥控，如蓝牙、PS2 手柄等 |
+
+完整规则见 [`2026 新生机械赛赛事手册（初版）`](docs/competition-manual-2026.pdf)。手册为初版，实际规则应以组委会后续正式发布并生效的文件与公告为准。
 
 ## 方案概览
 
@@ -45,7 +71,7 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 
 - 类型：泡沫球。
 - 单颗质量：**3 g**。
-- 直径：**3 cm（30 mm）**。
+- 直径：**3 cm（30 mm）**，与赛事手册第 3.2.5 节的规定一致。
 
 ## 机械设计与制造
 
@@ -180,12 +206,14 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 │   ├── 支撑柱/                          # 不同高度的支撑柱
 │   └── *.SLDPRT                         # 底板、挡板、螺柱等其他零件
 ├── docs/
+│   ├── competition-manual-2026.pdf       # 2026 新生机械赛赛事手册（初版）
 │   └── images/                          # 弹盘实物与减摩环材料照片
 ├── firmware/
 │   └── robot_controller/
 │       └── robot_controller.ino         # Arduino Uno 控制程序
 ├── .gitattributes                       # 文本与二进制文件的 Git 规则
-├── .gitignore                           # 临时文件和构建产物忽略规则
+├── .gitignore                           # 临时文件、构建产物和敏感名单忽略规则
+├── LICENSE                              # MIT License
 └── README.md
 ```
 
@@ -202,3 +230,5 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 本仓库保留比赛原始模型和控制逻辑，仅进行了目录整理、代码文件更名及说明文档补充。
 
 本项目采用 [MIT License](LICENSE)，版权所有 © 2026 Cui Ding。使用、修改和再分发本项目时，请保留原版权及许可声明。
+
+`docs/competition-manual-2026.pdf` 仅作为赛事资料收录，其权利归原权利人所有，不适用本项目的 MIT 许可证。获奖名单不属于本仓库的公开内容。
