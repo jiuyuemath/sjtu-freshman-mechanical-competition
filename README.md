@@ -109,9 +109,17 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 
 为解决这一问题，我们将一段**垃圾袋塑料提手**剪下，制成环形衬圈并安装在弹盘内侧。较光滑的塑料表面替代了部分原有接触面，减少了球、拨片与打印盘壁之间的直接摩擦。这个结构简单、成本很低的改进在实际测试中效果很好，因此一直沿用到了最终版弹盘。
 
-| 减摩环所用塑料提手材料 | 最终版弹盘顶部 | 最终版弹盘侧面 |
-| --- | --- | --- |
-| ![用于制作减摩环的垃圾袋塑料提手材料](docs/images/garbage-bag-handle-material.jpg) | ![最终版弹盘顶部实物](docs/images/feeding-tray-top.jpg) | ![最终版弹盘侧面实物](docs/images/feeding-tray-side.jpg) |
+**减摩环所用塑料提手材料**
+
+![用于制作减摩环的垃圾袋塑料提手材料](docs/images/garbage-bag-handle-material.jpg)
+
+**最终版弹盘顶部**
+
+![最终版弹盘顶部实物](docs/images/feeding-tray-top.jpg)
+
+**最终版弹盘侧面**
+
+![最终版弹盘侧面实物](docs/images/feeding-tray-side.jpg)
 
 ## 控制程序
 
