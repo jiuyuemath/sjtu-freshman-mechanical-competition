@@ -277,11 +277,11 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 
 | 成员 | 分工 |
 | --- | --- |
-| 崔丁 | 队长，主要负责机械构建与设计 |
-| 张扬 | 绘图 |
-| 俞俊一 | 团队成员 |
+| 崔丁 | 队长，机械与设计 |
+| 张扬 | 主力绘图 |
 | 万昊南 | 操作与 Vibe Coding |
 | 黄明威 | 装填 |
+| 俞俊一 | 团队成员 |
 
 ## 文件说明与许可
 
