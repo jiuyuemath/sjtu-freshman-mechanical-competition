@@ -9,4 +9,10 @@
 *.slddrw binary
 *.zip binary
 
+# Keep images and videos binary; never apply line-ending conversion.
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.mp4 binary
+
 *.md text eol=lf
