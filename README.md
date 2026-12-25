@@ -2,7 +2,7 @@
 
 **Freshman Mechanical Competition · School of Mechanical Engineering, Shanghai Jiao Tong University**
 
-> 🥈 本项目为第十四届上海交通大学机械与动力工程学院新生机械创意大赛参赛作品，最终获得第二名（亚军）。项目由机械建模与控制代码两部分组成，机器人采用麦克纳姆轮底盘、摩擦轮式发射装置和舵机供弹机构。
+> 🥈 本项目为“潍柴动力杯”第十四届上海交通大学机械与动力工程学院新生机械创意大赛参赛作品，最终获得第二名（亚军）。项目由机械建模与控制代码两部分组成，机器人采用麦克纳姆轮底盘、摩擦轮式发射装置和舵机供弹机构。
 
 ## English Overview
 
@@ -28,19 +28,20 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 | 中央城墙 | 两座并排的城墙，各高 600 mm，间隔 400 mm |
 | 地面穿孔 | 使用红、蓝小球；小球停留在中央区每个计 10 分，停留在对方城内每个计 15 分 |
 | 高空投石 | 使用黄色小球；打入对方外城、内城、瞭望塔分别计 30、50、70 分 |
-| 比赛小球 | 官方统一提供，直径均为 30 mm |
+| 比赛小球 | 官方统一提供的 EVA 球，直径均为 30 mm，单颗质量约 3 g |
 
 ### 车检关键约束
 
 | 项目 | 上限或要求 |
 | --- | --- |
-| 静态尺寸 | 不超过 400 mm × 400 mm × 300 mm |
-| 动态尺寸 | 不超过 500 mm × 500 mm × 400 mm |
+| 静态尺寸 | 不超过 400 mm × 400 mm × 350 mm |
+| 动态尺寸 | 不超过 500 mm × 500 mm × 450 mm |
 | 整车重量 | 不超过 3 kg，包含电池及所有比赛机构 |
 | 电路电压 | 任意两点间额定电压不得超过 12 V |
+| 发射速度 | 小球发射速度不得超过 15 m/s |
 | 控制方式 | 仅限无线遥控，如蓝牙、PS2 手柄等 |
 
-完整规则见 [`2026 新生机械赛赛事手册（初版）`](docs/competition-manual-2026.pdf)。手册为初版，实际规则应以组委会后续正式发布并生效的文件与公告为准。
+完整规则见 [`2026 新生机械赛赛事手册（新版）`](docs/competition-manual-2026.pdf)。本仓库收录当前提供的新版手册，实际规则仍应以组委会最新正式发布并生效的文件与公告为准。
 
 ## 方案概览
 
@@ -69,8 +70,8 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 
 ### 比赛发射物
 
-- 类型：泡沫球。
-- 单颗质量：**3 g**。
+- 类型：EVA 泡沫球。
+- 单颗质量：约 **3 g**，与新版赛事手册一致。
 - 直径：**3 cm（30 mm）**，与赛事手册第 3.2.5 节的规定一致。
 
 ## 机械设计与制造
@@ -206,7 +207,7 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 │   ├── 支撑柱/                          # 不同高度的支撑柱
 │   └── *.SLDPRT                         # 底板、挡板、螺柱等其他零件
 ├── docs/
-│   ├── competition-manual-2026.pdf       # 2026 新生机械赛赛事手册（初版）
+│   ├── competition-manual-2026.pdf       # 2026 新生机械赛赛事手册（新版）
 │   └── images/                          # 弹盘实物与减摩环材料照片
 ├── firmware/
 │   └── robot_controller/
