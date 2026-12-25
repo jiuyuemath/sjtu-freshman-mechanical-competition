@@ -55,6 +55,40 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 | 执行器驱动 | 项目硬件包含 BTS7960 驱动板，复现时需按实物核对具体接线 |
 | 制造 | 激光切割与 3D 打印相结合 |
 
+## 实物照片与设计演进
+
+### 最终版：双发射机构
+
+**整车前视**
+
+![最终版双发射机构整车前视](docs/images/final-robot-front.jpg)
+
+**整车俯视**
+
+![最终版双发射机构整车俯视](docs/images/final-robot-top.jpg)
+
+**整车侧视**
+
+![最终版双发射机构整车侧视](docs/images/final-robot-side.jpg)
+
+[观看最终版双发射机构演示视频](docs/videos/final-dual-launcher.mp4)
+
+### 设计演进与测试记录
+
+| 阶段或方案 | 资料 | 说明 |
+| --- | --- | --- |
+| 初版：滑梯平射 | [演示视频](docs/videos/initial-slide-launcher.mp4) | 早期滑梯平射方案 |
+| 最终版：双发射机构 | [演示视频](docs/videos/final-dual-launcher.mp4) | 最终采用的双发射机构 |
+| 速射测试 | [测试视频](docs/videos/rapid-fire-test.mp4) | 连续发射测试记录 |
+| 防空网原型 | [测试视频](docs/videos/anti-air-net-prototype.mp4) | 测试设计，最终未采用 |
+| 侧面防护原型 | [测试视频](docs/videos/side-defense-prototype.mp4) | 测试设计，最终未采用 |
+
+视频可在 GitHub 中点击链接播放或下载。
+
+**防空网测试原型（最终未采用）**
+
+![防空网测试原型](docs/images/anti-air-net-prototype.jpg)
+
 ## 发射装置与设计表现
 
 本设计采用**摩擦轮式发射方案**。两个发射电机带动摩擦轮旋转，泡沫球经过摩擦轮时获得速度并射出。程序可以控制两个发射电机的启停和转速档位，并配合供弹舵机完成发射流程。
@@ -216,7 +250,8 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 │   └── *.SLDPRT                         # 底板、挡板、螺柱等其他零件
 ├── docs/
 │   ├── competition-manual-2026.pdf       # 2026 新生机械赛赛事手册（新版）
-│   └── images/                          # 弹盘实物与减摩环材料照片
+│   ├── images/                          # 项目实物、弹盘与设计原型照片
+│   └── videos/                          # 演示与测试视频
 ├── firmware/
 │   └── robot_controller/
 │       └── robot_controller.ino         # Arduino Uno 控制程序
