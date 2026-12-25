@@ -271,6 +271,10 @@ In our practical tests, the friction-wheel launcher delivered medium-to-high acc
 
 ## 团队
 
+**亚军颁奖合影（左起：张扬、俞俊一、万昊南、黄明威、崔丁）**
+
+![团队亚军颁奖合影](docs/images/team-runner-up.jpg)
+
 | 成员 | 分工 |
 | --- | --- |
 | 崔丁 | 队长，主要负责机械构建与设计 |
